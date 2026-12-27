@@ -5,6 +5,7 @@
 ### What I'm building
 
 - **[TafsirKurd](https://tafsirkurd.com)**: the Quran with Kurdish tafsir, prayer times, adhkar and books. Works offline, with more than 10,000 downloads.
+  Get it on the [App Store](https://apps.apple.com/us/app/tafsirkurd/id6760433688) or [Google Play](https://play.google.com/store/apps/details?id=com.tafsirkurd.app).
 - **[Shahan Workspace](https://shahanworkspace.com)**: a calm, invite-only workspace for teams, with tasks, chat and calendar.
 
 ### Tools
